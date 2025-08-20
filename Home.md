@@ -1,1 +1,0 @@
-* ## "📝Plano de Testes":https://github.com/emanuelefraga/portifolio-dobbymap-petfriendly/wiki/Plano-de-Testes
