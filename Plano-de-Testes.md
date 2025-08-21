@@ -1,4 +1,4 @@
-# 🐕 Plano de Teste - Dobby Map API
+# 🐾 Plano de Teste - Dobby Map API
 **Baseado na ISO-29119-3**
 
 ---
