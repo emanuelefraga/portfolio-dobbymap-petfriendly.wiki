@@ -1,1 +1,7 @@
+Bem vindos a documentação da Dobby Map - API 🐶💕
+
 *  "📝Plano de Testes":https://github.com/emanuelefraga/portifolio-dobbymap-petfriendly/wiki/Plano-de-Testes
+* "⚙️Requisitos Funcionas":https://github.com/emanuelefraga/portifolio-dobbymap-petfriendly/wiki/Requisitos-Funcionais
+* "🚀Requisitos Não Funcionais":https://github.com/emanuelefraga/portifolio-dobbymap-petfriendly/wiki/Requisitos-N%C3%A3o-Funcionais
+* "✅Casos de Teste":https://github.com/emanuelefraga/portifolio-dobbymap-petfriendly/wiki/Casos-de-Teste
+* "🐞Bugs Registrados":https://github.com/emanuelefraga/portifolio-dobbymap-petfriendly/issues
