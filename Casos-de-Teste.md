@@ -662,5 +662,5 @@ E o corpo da resposta deve conter a lista de avaliações do local
 ## 📎 Versão do Documento
 
 - Versão: `1.0`
-- Última atualização: `20/08/2025`
+- Última atualização: `21/08/2025`
 - Responsável: Emanuele Fraga
