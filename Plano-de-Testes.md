@@ -122,7 +122,7 @@
 
 ## 8. Defeitos Conhecidos
 
-| ID | Defeito | Camada |
-|----|---------|--------|
-| BUG-001 | API permite cadastrar usuário duplicado | API |
-| BUG-002 | API aceita avaliações com nota inválida (texto, > 5 ou < 1) | API |
+| ID | Defeito | Camada | Status |
+|----|---------|--------|--------|
+| BUG-001 | API permite cadastrar usuário duplicado | API | Aguardando correção |
+| BUG-002 | API aceita avaliações com nota inválida (texto, > 5 ou < 1) | API | Corrigido |
