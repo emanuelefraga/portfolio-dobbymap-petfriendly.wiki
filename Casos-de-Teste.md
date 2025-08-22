@@ -267,31 +267,7 @@ Quando envio a requisição GET /places com o parâmetro type=shopping
 Então a resposta deve retornar status 200
 E o corpo da resposta deve conter apenas os locais do tipo "shopping"
 ```
-## ✅ CT12 – Cadastrar local com dados válidos
-
-**Prioridade:** Alta  
-**Rastreabilidade:** US03  
-
-### Pré-condições:
-- Usuário autenticado com token JWT válido.
-
-### Requisição:
-- `POST /places` com os campos válidos `{ name, type }`.
-
-### Resultado Esperado:
-- Retornar Status `201 Created` com mensagem de sucesso e dados do local cadastrado.
-
-### Pós-condições:
-- O novo local fica disponível na listagem geral e pode ser favoritado ou avaliado.
-
-### Cenário BDD:
-```gherkin
-Dado que o usuário está autenticado com token válido
-Quando envio a requisição POST /places com os campos "name" e "type" preenchidos corretamente
-Então a resposta deve retornar status 201
-E o corpo da resposta deve conter os dados do local cadastrado com sucesso
-```
-## ✅ CT13 – Cadastrar local com nome ausente
+## ✅ CT12 – Cadastrar local com nome ausente
 
 **Prioridade:** Média  
 **Rastreabilidade:** US03  
@@ -315,7 +291,7 @@ Quando envio a requisição POST /places com o campo "name" ausente
 Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem de erro indicando que o nome é obrigatório
 ```
-## ✅ CT14 – Cadastrar local com tipo ausente
+## ✅ CT13 – Cadastrar local com tipo ausente
 
 **Prioridade:** Média  
 **Rastreabilidade:** US03  
@@ -339,31 +315,7 @@ Quando envio a requisição POST /places com o campo "type" ausente
 Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem de erro indicando que o tipo é obrigatório
 ```
-## ✅ CT15 – Listar locais
-
-**Prioridade:** Alta  
-**Rastreabilidade:** US04  
-
-### Pré-condições:
-- Deve haver locais cadastrados no sistema.
-
-### Requisição:
-- `GET /places`
-
-### Resultado Esperado:
-- Retornar Status `200 OK` com a lista de locais cadastrados.
-
-### Pós-condições:
-- Nenhuma alteração no sistema.
-
-### Cenário BDD:
-```gherkin
-Dado que existem locais cadastrados no sistema
-Quando envio a requisição GET /places
-Então a resposta deve retornar status 200
-E o corpo da resposta deve conter a lista de locais cadastrados
-```
-## ✅ CT16 – Filtrar locais por tipo
+## ✅ CT14 – Filtrar locais por tipo
 
 **Prioridade:** Média  
 **Rastreabilidade:** US04  
@@ -387,7 +339,7 @@ Quando envio a requisição GET /places com o parâmetro type igual a "Praia"
 Então a resposta deve retornar status 200
 E o corpo da resposta deve conter somente os locais do tipo "Praia"
 ```
-## ✅ CT17 – Adicionar local aos favoritos
+## ✅ CT15 – Adicionar local aos favoritos
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US05  
@@ -413,7 +365,7 @@ Quando envio a requisição POST /users/{id}/favorites/{placeId}
 Então a resposta deve retornar status 200
 E o corpo da resposta deve confirmar que o local foi adicionado aos favoritos
 ```
-## ✅ CT18 – Remover local dos favoritos
+## ✅ CT16 – Remover local dos favoritos
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US05  
@@ -439,7 +391,7 @@ Quando envio a requisição DELETE /users/{id}/favorites/{placeId}
 Então a resposta deve retornar status 200
 E o corpo da resposta deve confirmar que o local foi removido dos favoritos
 ```
-## ✅ CT19 – Listar locais cadastrados
+## ✅ CT17 – Listar locais cadastrados
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US06  
@@ -465,7 +417,7 @@ Quando envio a requisição GET /places
 Então a resposta deve retornar status 200
 E o corpo da resposta deve conter a lista de locais cadastrados
 ```
-## ✅ CT20 – Filtrar locais por tipo
+## ✅ CT18 – Filtrar locais por tipo
 
 **Prioridade:** Média  
 **Rastreabilidade:** US06  
@@ -491,7 +443,7 @@ Quando envio a requisição GET /places com o parâmetro type igual a "Shopping"
 Então a resposta deve retornar status 200
 E o corpo da resposta deve conter apenas os locais com tipo "Shopping"
 ```
-## ✅ CT21 – Cadastrar avaliação válida
+## ✅ CT19 – Cadastrar avaliação válida
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US07  
@@ -517,7 +469,7 @@ Quando envio a requisição POST /places/{id}/reviews com nota e comentário vá
 Então a resposta deve retornar status 201
 E o corpo da resposta deve conter os dados da avaliação criada
 ```
-## ✅ CT22 – Cadastrar avaliação sem nota
+## ✅ CT20 – Cadastrar avaliação sem nota
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US07  
@@ -543,7 +495,7 @@ Quando envio a requisição POST /places/{id}/reviews sem o campo rating
 Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem informando que a nota é obrigatória
 ```
-## ✅ CT23 – Cadastrar avaliação duplicada pelo mesmo usuário
+## ✅ CT21 – Cadastrar avaliação duplicada pelo mesmo usuário
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US07  
@@ -570,7 +522,7 @@ Quando envio a requisição POST /places/{id}/reviews novamente
 Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem informando que o usuário já avaliou esse local
 ```
-## ✅ CT24 – Listar avaliações de um local com sucesso
+## ✅ CT22 – Listar avaliações de um local com sucesso
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US08  
@@ -594,7 +546,7 @@ Quando envio a requisição GET /places/{id}/reviews com um ID de local válido
 Então a resposta deve retornar status 200
 E o corpo da resposta deve conter a lista de avaliações desse local
 ```
-## ✅ CT25 – Listar avaliações de local inexistente
+## ✅ CT23 – Listar avaliações de local inexistente
 
 **Prioridade:** Média  
 **Rastreabilidade:** US08  
@@ -618,7 +570,7 @@ Quando envio a requisição GET /places/{id}/reviews
 Então a resposta deve retornar status 404
 E o corpo da resposta deve conter uma mensagem informando que o local não foi encontrado
 ```
-## ✅ CT26 – Cadastrar avaliação com nota inválida
+## ✅ CT24 – Cadastrar avaliação com nota inválida
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US07  
@@ -644,31 +596,7 @@ Quando envio a requisição POST /places/{id}/reviews com uma nota inválida
 Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem de erro indicando que a nota é inválida
 ```
-## ✅ CT27 – Listar avaliações de um local
-
-**Prioridade:** Alta  
-**Rastreabilidade:** US08  
-
-### Pré-condições:
-- Local já cadastrado com uma ou mais avaliações.
-
-### Requisição:
-- `GET /places/{id}/reviews`
-
-### Resultado Esperado:
-- Retornar Status `200 OK` com a lista de avaliações existentes para o local.
-
-### Pós-condições:
-- Nenhuma alteração no sistema; apenas leitura de dados.
-
-### Cenário BDD:
-```gherkin
-Dado que existe um local com avaliações cadastradas
-Quando envio a requisição GET /places/{id}/reviews
-Então a resposta deve retornar status 200
-E o corpo da resposta deve conter a lista de avaliações do local
-```
-## ✅ CT28 – Tentar cadastrar avaliação sem nota
+## ✅ CT25 – Tentar cadastrar avaliação sem nota
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US07  
@@ -693,7 +621,7 @@ Quando envio a requisição POST /places/{id}/reviews sem informar a nota
 Então a resposta deve retornar status 400
 E o corpo da resposta deve conter uma mensagem indicando que a nota é obrigatória
 ```
-## ✅ CT29 – Listar avaliações de um local com sucesso
+## ✅ CT26 – Listar avaliações de um local com sucesso
 
 **Prioridade:** Alta  
 **Rastreabilidade:** US08  
@@ -736,4 +664,3 @@ E o corpo da resposta deve conter a lista de avaliações do local
 - Versão: `1.0`
 - Última atualização: `20/08/2025`
 - Responsável: Emanuele Fraga
-
